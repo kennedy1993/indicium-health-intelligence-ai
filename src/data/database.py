@@ -178,8 +178,8 @@ class Database:
             try:
                 con.execute(f"DROP TABLE IF EXISTS {CASES_TABLE}_staging")
                 con.execute(f"CREATE TABLE {CASES_TABLE}_staging AS SELECT * FROM df_stage")
-                con.execute(f"DROP VIEW IF EXISTS vw_casos_diarios")
-                con.execute(f"DROP VIEW IF EXISTS vw_casos_mensais")
+                con.execute("DROP VIEW IF EXISTS vw_casos_diarios")
+                con.execute("DROP VIEW IF EXISTS vw_casos_mensais")
                 con.execute(f"DROP TABLE IF EXISTS {CASES_TABLE}")
                 con.execute(f"ALTER TABLE {CASES_TABLE}_staging RENAME TO {CASES_TABLE}")
                 con.execute(
