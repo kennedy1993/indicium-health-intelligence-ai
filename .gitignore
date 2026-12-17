@@ -1,0 +1,43 @@
+# Credenciais e configuração local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.streamlit/secrets.toml
+
+# Dados brutos e bases derivadas (podem conter dados pessoais de saúde)
+*.csv
+!data/external/*.example.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+data/raw/
+data/processed/
+data/database/
+data/vector_store/
+data/external/news/
+data/external/ibge_population_cache.json
+
+# Saídas geradas
+logs/
+reports/*.pdf
+reports/charts/
+reports/index.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

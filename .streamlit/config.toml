@@ -1,0 +1,26 @@
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0e3d7e"
+linkColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f6fb"
+textColor = "#191919"
+borderColor = "#d8e0ea"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+font = "sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#0e3d7e"
+secondaryBackgroundColor = "#1757ac"
+textColor = "#ffffff"
+borderColor = "#2a63ad"
